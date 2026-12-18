@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Surprise For You ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts to match the aesthetic -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- PAGE 1: ENVELOPE LANDING -->
+  <section id="page-envelope" class="page active">
+    <h1 class="script-title">A Little Surprise For You !</h1>
+    
+    <div class="envelope-wrapper" onclick="goToPage('page-gifts')">
+      <div class="envelope">
+        <div class="flap"></div>
+        <div class="wax-seal">❤️</div>
+      </div>
+    </div>
+
+    <p class="subtitle">tap the envelope for the surprise...</p>
+  </section>
+
+  <!-- PAGE 2: 3 CHOICES (GIFTS FOR YOU) -->
+  <section id="page-gifts" class="page">
+    <h1 class="script-title">Gifts for you</h1>
+
+    <div class="gifts-grid">
+      <div class="gift-card" onclick="goToPage('page-message')">
+        <div class="gift-icon">💌</div>
+        <p>Message</p>
+      </div>
+
+      <div class="gift-card" onclick="goToPage('page-memories')">
+        <div class="gift-icon">🧸</div>
+        <p>Memories</p>
+      </div>
+
+      <div class="gift-card" onclick="goToPage('page-flowers')">
+        <div class="gift-icon">💐</div>
+        <p>Flowers</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 3: MESSAGE (POLAROIDS + LETTER) -->
+  <section id="page-message" class="page">
+    <div class="polaroid-container">
+      <div class="polaroid tilt-left">
+        <img src="images/polaroid1.jpg" alt="Memory 1" />
+      </div>
+      <div class="polaroid tilt-right">
+        <img src="images/polaroid2.jpg" alt="Memory 2" />
+      </div>
+    </div>
+
+    <div class="letter-box">
+      <h2 class="script-subtitle">My dearest love, 🤍</h2>
+      <p>
+        I honestly can't put into words how grateful I am to have you in my life.
+        Through every smile, every laugh, every challenge, and every moment we've shared,
+        you've become one of the most important parts of my world.
+      </p>
+      <p>
+        Thank you for choosing me every single day. Thank you for your patience,
+        your understanding, your love, and your constant support. I am so lucky to call you mine.
+      </p>
+      <p>
+        Here's to all the memories we've made and all the beautiful moments still waiting for us.
+        I love you more than words can ever explain. ❤️
+      </p>
+    </div>
+
+    <button class="back-btn" onclick="goToPage('page-gifts')">← Back to Gifts</button>
+  </section>
+
+  <!-- PAGE 4: MEMORIES (STRIP + SCROLLABLE COLLAGE) -->
+  <section id="page-memories" class="page">
+    <h1 class="script-title">Memories Made With You</h1>
+
+    <div class="memories-card">
+      <div class="photo-strip">
+        <img src="images/strip1.jpg" alt="Strip 1" />
+        <img src="images/strip2.jpg" alt="Strip 2" />
+        <img src="images/strip3.jpg" alt="Strip 3" />
+        <img src="images/strip4.jpg" alt="Strip 4" />
+      </div>
+
+      <div class="memories-note">
+        <p>
+          Every photo here tells a story—a moment filled with laughter, love, and memories
+          that I'll always cherish. From the simplest days to the most unforgettable adventures,
+          every memory is special because it was spent with you.
+        </p>
+        <p>
+          Scroll down to see more of us... ↓
+        </p>
+      </div>
+    </div>
+
+    <!-- Scroll-down Collage Section -->
+    <div class="collage-section">
+      <div class="collage-bg-overlay"></div>
+      <div class="collage-grid">
+        <div class="collage-photo tilt-left"><img src="images/collage1.jpg" alt="Us 1" /></div>
+        <div class="collage-photo tilt-right"><img src="images/collage2.jpg" alt="Us 2" /></div>
+        <div class="collage-photo tilt-left"><img src="images/collage3.jpg" alt="Us 3" /></div>
+        <div class="collage-photo tilt-right"><img src="images/collage4.jpg" alt="Us 4" /></div>
+      </div>
+    </div>
+
+    <button class="back-btn" onclick="goToPage('page-gifts')">← Back to Gifts</button>
+  </section>
+
+  <!-- PAGE 5: FLOWERS + SCROLL DOWN TO "IT'S A YES" -->
+  <section id="page-flowers" class="page">
+    <div class="gingham-wrapper">
+      <div class="flower-card">
+        <div class="bouquet-emoji">💐</div>
+        <p>
+          If I could, I would hand these flowers to you in person and watch your smile light up the room.
+          Since I can't always be there, please accept these virtual flowers as a small reminder of how much you mean to me.
+        </p>
+        <p>
+          These may only be virtual flowers, but the love behind them is real, endless, and all yours. 🌷🤍
+        </p>
+        <p class="scroll-hint">Scroll down for one last thing... ↓</p>
+      </div>
+    </div>
+
+    <!-- Finale Section inside Flowers Page -->
+    <div class="finale-section">
+      <div class="finale-overlay"></div>
+      <div class="finale-content">
+        <h2 class="finale-title">It's a yes!</h2>
+        <p class="finale-hashtag">#OfficiallyYours</p>
+      </div>
+    </div>
+
+    <button class="back-btn" onclick="goToPage('page-gifts')">← Back to Gifts</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
